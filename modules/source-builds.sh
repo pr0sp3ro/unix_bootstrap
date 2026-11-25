@@ -30,7 +30,7 @@ check_repo() {
 
 preflight_sources() {
     if contains personal "${selected_modules[@]}"; then
-        check_repo "https://github.com/$GIT_USERNAME/scripts.git" "$HOME/.local/scripts"
+        check_repo "https://github.com/$GIT_USERNAME/scripts.git" "$HOME/src/git/scripts"
     fi
 
     if contains mnu "${selected_modules[@]}"; then
@@ -52,7 +52,7 @@ plan_sources() {
     fi
 
     if contains personal "${selected_modules[@]}"; then
-        printf 'Clone https://github.com/%s/scripts.git to %s/.local/scripts, preserve matching checkouts.\n' "$GIT_USERNAME" "$HOME"
+        printf 'Clone https://github.com/%s/scripts.git to %s/src/git/scripts, preserve matching checkouts.\n' "$GIT_USERNAME" "$HOME"
     fi
 }
 
@@ -120,7 +120,7 @@ configure_sources() {
             fi
             ;;
         personal)
-            clone_repo "https://github.com/$GIT_USERNAME/scripts.git" "$HOME/.local/scripts"
+            clone_repo "https://github.com/$GIT_USERNAME/scripts.git" "$HOME/src/git/scripts"
             ;;
     esac
 }
