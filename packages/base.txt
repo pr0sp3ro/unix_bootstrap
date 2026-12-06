@@ -2,6 +2,7 @@ base
 base-devel
 linux-firmware
 archlinux-keyring
+pacman-contrib
 sudo
 git
 curl
