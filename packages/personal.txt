@@ -1,7 +1,7 @@
 stow
 tmux
 firefox
-lxappearance
+nwg-look
 mpc
 mpd
 ncmpcpp
